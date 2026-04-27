@@ -1,0 +1,5161 @@
+{
+  "Oslo": [
+    {
+      "asn": 16186,
+      "name": "IP Group",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:FIXO",
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 6453,
+      "name": "TATA Communications Ltd",
+      "info_traffic": "20-50Tbps",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 500000,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 44654,
+      "name": "Media Network Services",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 100,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 3257,
+      "name": "GTT Communications (AS3257)",
+      "info_traffic": "",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 500000,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 49788,
+      "name": "Nexthop AS",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 150,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo",
+        "netfac:Trollåsen, Oslo"
+      ]
+    },
+    {
+      "asn": 50304,
+      "name": "Blix Solutions AS",
+      "info_traffic": "200-300Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 5000,
+      "sources": [
+        "IXP:FIXO",
+        "IXP:NIX1",
+        "netfac:Oslo",
+        "netfac:Trollåsen, Oslo"
+      ]
+    },
+    {
+      "asn": 42708,
+      "name": "Portlane",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 2000,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 21195,
+      "name": "DGC One AB",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 250,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 50272,
+      "name": "AVUR",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:FIXO",
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 39783,
+      "name": "Rent a Rack AS",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 30,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 2116,
+      "name": "GlobalConnect AS2116",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 6000,
+      "sources": [
+        "IXP:FIXO",
+        "IXP:NIX1",
+        "IXP:NIX2",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 30950,
+      "name": "Eviny AS30950",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 200,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 42400,
+      "name": "MultiHost IT AS",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 5,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 57202,
+      "name": "Konstant AS",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 2,
+      "sources": [
+        "IXP:FIXO",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 35742,
+      "name": "Qbrick AB",
+      "info_traffic": "100-200Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 200163,
+      "name": "Itera Norge AS",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 4,
+      "sources": [
+        "IXP:FIXO",
+        "netfac:Oslo",
+        "netfac:Trollåsen, Oslo"
+      ]
+    },
+    {
+      "asn": 60717,
+      "name": "Bayonette AS",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": null,
+      "sources": [
+        "netfac:Oslo",
+        "netfac:Trollåsen, Oslo"
+      ]
+    },
+    {
+      "asn": 13335,
+      "name": "Cloudflare",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 80000,
+      "sources": [
+        "IXP:FIXO",
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 12996,
+      "name": "Domeneshop AS",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:FIXO",
+        "IXP:NIX1",
+        "IXP:NIX2",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 201895,
+      "name": "PatientSky Danmark",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 1,
+      "sources": [
+        "netfac:Trollåsen, Oslo"
+      ]
+    },
+    {
+      "asn": 56809,
+      "name": "ISOKRON AS",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 0,
+      "sources": [
+        "IXP:FIXO",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 2603,
+      "name": "NORDUnet",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 9000,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 34087,
+      "name": "NTE Bredbånd AS",
+      "info_traffic": "100-200Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 300,
+      "sources": [
+        "IXP:FIXO",
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 21171,
+      "name": "Schibsted ASA",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 2,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 39029,
+      "name": "Redpill Linpro",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 10,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo",
+        "netfac:Trollåsen, Oslo"
+      ]
+    },
+    {
+      "asn": 6939,
+      "name": "Hurricane Electric",
+      "info_traffic": "100+Tbps",
+      "policy_general": "Open",
+      "info_prefixes4": 210000,
+      "sources": [
+        "IXP:FIXO",
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 42473,
+      "name": "Anexia",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 1000,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 49409,
+      "name": "Iver Norge",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:FIXO",
+        "netfac:Oslo",
+        "netfac:Trollåsen, Oslo"
+      ]
+    },
+    {
+      "asn": 29695,
+      "name": "Lyse Tele AS",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 600,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 16509,
+      "name": "Amazon.com",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 16000,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 1299,
+      "name": "Arelion (Twelve99)",
+      "info_traffic": "100+Tbps",
+      "policy_general": "Restrictive",
+      "info_prefixes4": null,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 57381,
+      "name": "Fnutt Consulting",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 1,
+      "sources": [
+        "IXP:FIXO",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 6233,
+      "name": "xTom United States",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 1000,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 35487,
+      "name": "Misaka Network, Inc. (EMEA)",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 100,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 54113,
+      "name": "Fastly, Inc.",
+      "info_traffic": "100+Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 1000,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 61300,
+      "name": "FIXO Route Servers",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 150000,
+      "sources": [
+        "IXP:FIXO",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 61213,
+      "name": "Visma",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 0,
+      "sources": [
+        "netfac:Oslo",
+        "netfac:Trollåsen, Oslo"
+      ]
+    },
+    {
+      "asn": 2119,
+      "name": "Telenor (Norway/Sweden)",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 1500,
+      "sources": [
+        "IXP:NIX1",
+        "IXP:NIX2",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 12552,
+      "name": "GlobalConnect AS12552",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 6000,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 206774,
+      "name": "inetbolaget",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 5,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 56655,
+      "name": "Gigahost AS",
+      "info_traffic": "500-1000Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 1000,
+      "sources": [
+        "IXP:FIXO",
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 28824,
+      "name": "EMP Secure AS",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:FIXO",
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 8075,
+      "name": "Microsoft",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 2000,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 25148,
+      "name": "Basefarm AS",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:NIX1",
+        "IXP:NIX2",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 205976,
+      "name": "Innit",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 1,
+      "sources": [
+        "IXP:FIXO",
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 224,
+      "name": "Uninett",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:NIX1",
+        "IXP:NIX2",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 199339,
+      "name": "Bulk Infrastructure AS",
+      "info_traffic": "",
+      "policy_general": "No",
+      "info_prefixes4": 2,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 174,
+      "name": "Cogent Communications, Inc.",
+      "info_traffic": "100+Tbps",
+      "policy_general": "No",
+      "info_prefixes4": 700000,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 19039,
+      "name": "DurableDNS LLC",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 30,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 3399,
+      "name": "Obenet",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 500,
+      "sources": [
+        "IXP:FIXO",
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 8069,
+      "name": "Microsoft AS8069",
+      "info_traffic": "",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 2000,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 48144,
+      "name": "Orb",
+      "info_traffic": "",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 10,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 41869,
+      "name": "Blix Fiber",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 0,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 21485,
+      "name": "Foilhat",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 15,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 202060,
+      "name": "viddy networks",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 5000,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 25400,
+      "name": "Telia Norge",
+      "info_traffic": "",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 500,
+      "sources": [
+        "IXP:NIX1",
+        "IXP:NIX2",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 203650,
+      "name": "Funn",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 0,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 42388,
+      "name": "Anexia CloudDNS",
+      "info_traffic": "",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 10,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 33164,
+      "name": "Iristel",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 32261,
+      "name": "Subspace",
+      "info_traffic": "",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 40,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 49544,
+      "name": "i3D.net",
+      "info_traffic": "5-10Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 5000,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 20940,
+      "name": "Akamai Technologies",
+      "info_traffic": "100+Tbps",
+      "policy_general": "Open",
+      "info_prefixes4": 12000,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 207788,
+      "name": "Sjur Fredriksen",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 4,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 29479,
+      "name": "Transdata",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 500,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 211946,
+      "name": "Saltandfish",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 22,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 57829,
+      "name": "Iver",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 400,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo",
+        "netfac:Trollåsen, Oslo"
+      ]
+    },
+    {
+      "asn": 62271,
+      "name": "BLIXTRANSIT",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": null,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 61292,
+      "name": "Blix Solutions Singapore",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 500,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 8473,
+      "name": "Bahnhof",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 1000,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 63473,
+      "name": "HostHatch",
+      "info_traffic": "300-500Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 1000,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 199524,
+      "name": "Gcore",
+      "info_traffic": "10-20Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 5000,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 9009,
+      "name": "M247",
+      "info_traffic": "5-10Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 5000,
+      "sources": [
+        "IXP:FIXO",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 212175,
+      "name": "Stelia",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 1000,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 6667,
+      "name": "Elisa Corporation",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 900,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 203779,
+      "name": "Nordfiber",
+      "info_traffic": "100-200Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 75,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 47584,
+      "name": "Stelia IX Route Collector",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 211309,
+      "name": "OBOS Nett",
+      "info_traffic": "100-200Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 5000,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo",
+        "netfac:Trollåsen, Oslo"
+      ]
+    },
+    {
+      "asn": 51468,
+      "name": "One.com",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 20189,
+      "name": "Akamai Direct Connect",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 40,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 212514,
+      "name": "SpanningNetworks AS",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 5000,
+      "sources": [
+        "IXP:FIXO",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 214486,
+      "name": "CyberHawk",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 0,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 60068,
+      "name": "CDN77",
+      "info_traffic": "50-100Tbps",
+      "policy_general": "Open",
+      "info_prefixes4": 6000,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 8648,
+      "name": "one.com Group AB and its subsidiaries",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 300,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 44511,
+      "name": "SLÅEN SYGARD",
+      "info_traffic": "0-20Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 1,
+      "sources": [
+        "IXP:FIXO",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 61122,
+      "name": "BLIXGROUP",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 0,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 13237,
+      "name": "euNetworks Group",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 5000,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 544,
+      "name": "Telia International Network",
+      "info_traffic": "",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 5000,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 5400,
+      "name": "BT",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 20000,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 33425,
+      "name": "CoreWeave",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 200,
+      "sources": [
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 212665,
+      "name": "SANDEFJORD FIBER",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "IXP:FIXO",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 39351,
+      "name": "31173 Services",
+      "info_traffic": "200-300Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 650,
+      "sources": [
+        "IXP:NIX1",
+        "IXP:Netnod Oslo BLUE -- MTU9K",
+        "IXP:Netnod Oslo GREEN -- MTU9K",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 15932,
+      "name": "Telenor Linx",
+      "info_traffic": "",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 34989,
+      "name": "ServeTheWorld AS",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": null,
+      "sources": [
+        "IXP:NIX1",
+        "netfac:Oslo"
+      ]
+    },
+    {
+      "asn": 702,
+      "name": "Verizon - EMEA",
+      "info_traffic": "",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 15000,
+      "sources": [
+        "IXP:NIX1"
+      ]
+    },
+    {
+      "asn": 33079,
+      "name": "ISC F-ROOT OSL1",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 5,
+      "sources": [
+        "IXP:NIX1",
+        "IXP:NIX2"
+      ]
+    },
+    {
+      "asn": 2874,
+      "name": "Orange Business Services Nordics",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 2000,
+      "sources": [
+        "IXP:NIX1"
+      ]
+    },
+    {
+      "asn": 8674,
+      "name": "Netnod",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 500,
+      "sources": [
+        "IXP:NIX1"
+      ]
+    },
+    {
+      "asn": 5619,
+      "name": "TietoEVRY Norway",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:NIX1",
+        "IXP:NIX2"
+      ]
+    },
+    {
+      "asn": 201454,
+      "name": "UPHEADS",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 10,
+      "sources": [
+        "IXP:NIX1"
+      ]
+    },
+    {
+      "asn": 57423,
+      "name": "Sigterm",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 1,
+      "sources": [
+        "IXP:FIXO"
+      ]
+    },
+    {
+      "asn": 3856,
+      "name": "PCH AS3856",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 1,
+      "sources": [
+        "IXP:NIX1",
+        "IXP:NIX2"
+      ]
+    },
+    {
+      "asn": 13243,
+      "name": "EVRY NORGE",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "IXP:FIXO"
+      ]
+    },
+    {
+      "asn": 250,
+      "name": "AS250.net",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 8,
+      "sources": [
+        "IXP:FIXO"
+      ]
+    },
+    {
+      "asn": 39287,
+      "name": "ab stract",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "IXP:FIXO"
+      ]
+    },
+    {
+      "asn": 209861,
+      "name": "Christoffer Aasum Unes",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 1,
+      "sources": [
+        "IXP:FIXO"
+      ]
+    },
+    {
+      "asn": 24482,
+      "name": "SG.GS",
+      "info_traffic": "500-1000Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 15000,
+      "sources": [
+        "IXP:FIXO",
+        "IXP:NIX1"
+      ]
+    },
+    {
+      "asn": 56828,
+      "name": "Norsk Helsenett SF",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "IXP:NIX1",
+        "IXP:NIX2"
+      ]
+    },
+    {
+      "asn": 8896,
+      "name": "GlobalConnect AS8896",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "No",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:FIXO",
+        "IXP:NIX1"
+      ]
+    },
+    {
+      "asn": 57660,
+      "name": "Com4",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 8,
+      "sources": [
+        "IXP:NIX1"
+      ]
+    },
+    {
+      "asn": 26414,
+      "name": "Unicycle, LLC - AS26414",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 3,
+      "sources": [
+        "IXP:FIXO"
+      ]
+    },
+    {
+      "asn": 26415,
+      "name": "VeriSign Global Registry Services",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 300,
+      "sources": [
+        "IXP:NIX1"
+      ]
+    },
+    {
+      "asn": 200781,
+      "name": "Tampnet",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 250,
+      "sources": [
+        "IXP:NIX1"
+      ]
+    },
+    {
+      "asn": 31726,
+      "name": "Telefiber",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 60,
+      "sources": [
+        "IXP:FIXO",
+        "IXP:NIX1"
+      ]
+    },
+    {
+      "asn": 50270,
+      "name": "NPT",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 5,
+      "sources": [
+        "IXP:NIX1"
+      ]
+    },
+    {
+      "asn": 15659,
+      "name": "NextGenTel",
+      "info_traffic": "100-200Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 22,
+      "sources": [
+        "IXP:FIXO",
+        "IXP:NIX1",
+        "IXP:NIX2"
+      ]
+    },
+    {
+      "asn": 31800,
+      "name": "DALnet IRC Network",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 2,
+      "sources": [
+        "IXP:FIXO"
+      ]
+    },
+    {
+      "asn": 19679,
+      "name": "Dropbox",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:NIX1"
+      ]
+    },
+    {
+      "asn": 34927,
+      "name": "FogNet - iFog GmbH",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 2000,
+      "sources": [
+        "IXP:FIXO"
+      ]
+    },
+    {
+      "asn": 31169,
+      "name": "Sognenett",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:NIX1"
+      ]
+    },
+    {
+      "asn": 32934,
+      "name": "Meta",
+      "info_traffic": "100+Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:FIXO"
+      ]
+    },
+    {
+      "asn": 39787,
+      "name": "TV 2 OSL",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 0,
+      "sources": [
+        "IXP:FIXO",
+        "IXP:NIX1",
+        "IXP:NIX2"
+      ]
+    },
+    {
+      "asn": 61006,
+      "name": "Bredbandsfylket Troms AS",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 20,
+      "sources": [
+        "IXP:NIX1"
+      ]
+    },
+    {
+      "asn": 42,
+      "name": "PCH AS42",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 600,
+      "sources": [
+        "IXP:NIX1",
+        "IXP:NIX2"
+      ]
+    },
+    {
+      "asn": 201526,
+      "name": "DE-CIX Oslo Route Servers",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 250000,
+      "sources": [
+        "IXP:DE-CIX Oslo"
+      ]
+    },
+    {
+      "asn": 207137,
+      "name": "PacketHub AS207137",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 5000,
+      "sources": [
+        "IXP:NIX1"
+      ]
+    },
+    {
+      "asn": 210152,
+      "name": "Jon Arve Vanvik",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "IXP:FIXO"
+      ]
+    },
+    {
+      "asn": 33891,
+      "name": "Core-Backbone",
+      "info_traffic": "10-20Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 25000,
+      "sources": [
+        "IXP:NIX1"
+      ]
+    },
+    {
+      "asn": 212232,
+      "name": "BGP.Tools Route Collector",
+      "info_traffic": "20-100Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 1,
+      "sources": [
+        "IXP:FIXO"
+      ]
+    },
+    {
+      "asn": 112,
+      "name": "DNS-OARC-112",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 2,
+      "sources": [
+        "IXP:DE-CIX Oslo"
+      ]
+    },
+    {
+      "asn": 210475,
+      "name": "VANVIK",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 3,
+      "sources": [
+        "IXP:FIXO"
+      ]
+    },
+    {
+      "asn": 199938,
+      "name": "Netzwerge",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 200,
+      "sources": [
+        "IXP:DE-CIX Oslo"
+      ]
+    },
+    {
+      "asn": 205530,
+      "name": "DE-CIX R&D Measurement",
+      "info_traffic": "0-20Mbps",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 10,
+      "sources": [
+        "IXP:DE-CIX Oslo"
+      ]
+    },
+    {
+      "asn": 52025,
+      "name": "ParadoxNetworks Limited",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 1000,
+      "sources": [
+        "IXP:FIXO"
+      ]
+    },
+    {
+      "asn": 205529,
+      "name": "DE-CIX Monitoring",
+      "info_traffic": "20-100Mbps",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 0,
+      "sources": [
+        "IXP:DE-CIX Oslo"
+      ]
+    },
+    {
+      "asn": 42541,
+      "name": "Fiberby",
+      "info_traffic": "100-200Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 500,
+      "sources": [
+        "IXP:DE-CIX Oslo"
+      ]
+    },
+    {
+      "asn": 206125,
+      "name": "Nicklas Yli-Länttä",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "IXP:FIXO"
+      ]
+    },
+    {
+      "asn": 9201,
+      "name": "Swedish Armed Forces",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 40,
+      "sources": [
+        "IXP:NIX1"
+      ]
+    },
+    {
+      "asn": 9145,
+      "name": "EWE TEL",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Open",
+      "info_prefixes4": 500,
+      "sources": [
+        "IXP:DE-CIX Oslo"
+      ]
+    },
+    {
+      "asn": 51531,
+      "name": "DE-CIX Services",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 25,
+      "sources": [
+        "IXP:DE-CIX Oslo"
+      ]
+    },
+    {
+      "asn": 3292,
+      "name": "TDC A/S",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 2500,
+      "sources": [
+        "IXP:DE-CIX Oslo"
+      ]
+    },
+    {
+      "asn": 203201,
+      "name": "Infrastructure COLO",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 60,
+      "sources": [
+        "IXP:NIX1"
+      ]
+    },
+    {
+      "asn": 13150,
+      "name": "Cato Networks",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 800,
+      "sources": [
+        "IXP:NIX1"
+      ]
+    }
+  ],
+  "Geneva": [
+    {
+      "asn": 29215,
+      "name": "V-Com Openpath",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 100,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 3303,
+      "name": "Swisscom",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 10000,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 6830,
+      "name": "Liberty Global",
+      "info_traffic": "",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 40000,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 174,
+      "name": "Cogent Communications, Inc.",
+      "info_traffic": "100+Tbps",
+      "policy_general": "No",
+      "info_prefixes4": 700000,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 20932,
+      "name": "SIG Telecom",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 30781,
+      "name": "Free Pro",
+      "info_traffic": "300-500Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 1000,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 13030,
+      "name": "Init7",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 10000,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 12350,
+      "name": "VTX Services SA",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 43,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 25091,
+      "name": "IP-Max SA",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 600,
+      "sources": [
+        "IXP:CIXP",
+        "IXP:Free-IX Switzerland",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 12333,
+      "name": "DFI Service SA",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 25,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 15547,
+      "name": "netplus.ch",
+      "info_traffic": "100-200Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 43531,
+      "name": "IX Reach",
+      "info_traffic": "300-500Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 850,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 29075,
+      "name": "IELO",
+      "info_traffic": "200-300Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 50000,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 24904,
+      "name": "KWAOO, K-NET",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 120,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 41913,
+      "name": "Computerline Group",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 48885,
+      "name": "Neocarrier Communications",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 1000,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 44494,
+      "name": "VIA-NUMERICA",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 7,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 8309,
+      "name": "Sipartech",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 500,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 60804,
+      "name": "Swiss Network SA",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 61098,
+      "name": "Akenes SA",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 60129,
+      "name": "CSTI",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 2,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 6939,
+      "name": "Hurricane Electric",
+      "info_traffic": "100+Tbps",
+      "policy_general": "Open",
+      "info_prefixes4": 210000,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 6730,
+      "name": "Sunrise GmbH",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 5000,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 15600,
+      "name": "Quickline AG",
+      "info_traffic": "500-1000Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 300,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 13237,
+      "name": "euNetworks Group",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 5000,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 57581,
+      "name": "STREEEMING",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 58453,
+      "name": "China Mobile International",
+      "info_traffic": "10-20Tbps",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 80000,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 13335,
+      "name": "Cloudflare",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 80000,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 15796,
+      "name": "SALT MOBILE",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 2,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 47176,
+      "name": "GAS&COM",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 150,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 49028,
+      "name": "D-LAKE AS49028",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 100,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 29222,
+      "name": "Infomaniak Network SA",
+      "info_traffic": "200-300Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 39180,
+      "name": "LASOTEL",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 200,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 8075,
+      "name": "Microsoft",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 2000,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 34177,
+      "name": "CELESTE",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 350,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 8220,
+      "name": "Colt",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 25000,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 8069,
+      "name": "Microsoft AS8069",
+      "info_traffic": "",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 2000,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 4455,
+      "name": "BSO",
+      "info_traffic": "300-500Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 1500,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 6774,
+      "name": "BICS",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 10000,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 197981,
+      "name": "InterCloud",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 205845,
+      "name": "PLANISWARE EUROPE",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 5,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 44530,
+      "name": "Hopus",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 200000,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 35625,
+      "name": "Eurofiber France",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 5000,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 1299,
+      "name": "Arelion (Twelve99)",
+      "info_traffic": "100+Tbps",
+      "policy_general": "Restrictive",
+      "info_prefixes4": null,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 16839,
+      "name": "Service-now.com",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 100,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 213929,
+      "name": "UP-NETWORK Sàrl",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 55256,
+      "name": "Netskope",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "IXP:CIXP",
+        "netfac:Geneva"
+      ]
+    },
+    {
+      "asn": 559,
+      "name": "SWITCH",
+      "info_traffic": "200-300Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 300,
+      "sources": [
+        "IXP:CIXP"
+      ]
+    },
+    {
+      "asn": 33845,
+      "name": "BIT/FOITT",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 5,
+      "sources": [
+        "IXP:CIXP"
+      ]
+    },
+    {
+      "asn": 12654,
+      "name": "RIPE NCC RIS Project",
+      "info_traffic": "0-20Mbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:CIXP"
+      ]
+    },
+    {
+      "asn": 8674,
+      "name": "Netnod",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 500,
+      "sources": [
+        "IXP:CIXP"
+      ]
+    },
+    {
+      "asn": 6776,
+      "name": "TheNet - Internet Services AG",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 40,
+      "sources": [
+        "IXP:CIXP"
+      ]
+    },
+    {
+      "asn": 513,
+      "name": "CERN",
+      "info_traffic": "200-300Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:CIXP"
+      ]
+    },
+    {
+      "asn": 43142,
+      "name": "Adeli",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:CIXP"
+      ]
+    },
+    {
+      "asn": 24115,
+      "name": "Equinix Internet Exchange - MLPE Route Servers",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 400000,
+      "sources": [
+        "IXP:CIXP"
+      ]
+    },
+    {
+      "asn": 25152,
+      "name": "RIPE NCC K-Root Operations",
+      "info_traffic": "0-20Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 5,
+      "sources": [
+        "IXP:CIXP"
+      ]
+    },
+    {
+      "asn": 34781,
+      "name": "SIL Citycable",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 6,
+      "sources": [
+        "IXP:CIXP"
+      ]
+    },
+    {
+      "asn": 2603,
+      "name": "NORDUnet",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 9000,
+      "sources": [
+        "IXP:CIXP"
+      ]
+    },
+    {
+      "asn": 15576,
+      "name": "NTS Workspace AG",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 1000,
+      "sources": [
+        "IXP:CIXP"
+      ]
+    },
+    {
+      "asn": 15830,
+      "name": "Equinix as15830",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 5000,
+      "sources": [
+        "IXP:CIXP"
+      ]
+    },
+    {
+      "asn": 198330,
+      "name": "NEXEREN",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:CIXP"
+      ]
+    },
+    {
+      "asn": 42,
+      "name": "PCH AS42",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 600,
+      "sources": [
+        "IXP:CIXP"
+      ]
+    },
+    {
+      "asn": 3856,
+      "name": "PCH AS3856",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 1,
+      "sources": [
+        "IXP:CIXP"
+      ]
+    },
+    {
+      "asn": 8298,
+      "name": "IPng Networks GmbH",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 350,
+      "sources": [
+        "IXP:Free-IX Switzerland"
+      ]
+    },
+    {
+      "asn": 35360,
+      "name": "GarguNet",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "IXP:Free-IX Switzerland"
+      ]
+    },
+    {
+      "asn": 51530,
+      "name": "FreeIX: Switzerland Services",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 150000,
+      "sources": [
+        "IXP:Free-IX Switzerland"
+      ]
+    },
+    {
+      "asn": 210036,
+      "name": "Rayhaan Networks",
+      "info_traffic": "20-100Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 16,
+      "sources": [
+        "IXP:Free-IX Switzerland"
+      ]
+    },
+    {
+      "asn": 12307,
+      "name": "Sandro Bolliger",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 25,
+      "sources": [
+        "IXP:Free-IX Switzerland"
+      ]
+    },
+    {
+      "asn": 50869,
+      "name": "Free-IX Remote",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 350000,
+      "sources": [
+        "IXP:Free-IX Switzerland"
+      ]
+    },
+    {
+      "asn": 45009,
+      "name": "BytePark",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "IXP:Free-IX Switzerland"
+      ]
+    },
+    {
+      "asn": 34615,
+      "name": "Universal Exports",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 25,
+      "sources": [
+        "IXP:Free-IX Switzerland"
+      ]
+    },
+    {
+      "asn": 44854,
+      "name": "ERITAP",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "IXP:Free-IX Switzerland"
+      ]
+    },
+    {
+      "asn": 112,
+      "name": "DNS-OARC-112",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 2,
+      "sources": [
+        "IXP:Free-IX Switzerland"
+      ]
+    },
+    {
+      "asn": 213317,
+      "name": "Syndicat intercommunal d'énergie et de e-communication de l'Ain",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 1,
+      "sources": [
+        "IXP:CIXP"
+      ]
+    },
+    {
+      "asn": 42275,
+      "name": "Three Fourteen",
+      "info_traffic": "20-100Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "IXP:Free-IX Switzerland"
+      ]
+    },
+    {
+      "asn": 35202,
+      "name": "OTG",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 4,
+      "sources": [
+        "IXP:Free-IX Switzerland"
+      ]
+    },
+    {
+      "asn": 57118,
+      "name": "CommunityRack.org",
+      "info_traffic": "20-100Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 40,
+      "sources": [
+        "IXP:Free-IX Switzerland"
+      ]
+    },
+    {
+      "asn": 4601,
+      "name": "DaKnObNET",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 64,
+      "sources": [
+        "IXP:Free-IX Switzerland"
+      ]
+    },
+    {
+      "asn": 57777,
+      "name": "Massar's Network",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "IXP:Free-IX Switzerland"
+      ]
+    },
+    {
+      "asn": 2027,
+      "name": "MilkyWan",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 200,
+      "sources": [
+        "IXP:CIXP"
+      ]
+    },
+    {
+      "asn": 59812,
+      "name": "Glücklich Lab",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "IXP:Free-IX Switzerland"
+      ]
+    },
+    {
+      "asn": 34019,
+      "name": "Hivane",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 200,
+      "sources": [
+        "IXP:Free-IX Switzerland"
+      ]
+    },
+    {
+      "asn": 209823,
+      "name": "Enki Multimedia",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "IXP:Free-IX Switzerland"
+      ]
+    },
+    {
+      "asn": 205112,
+      "name": "PHILUNET GmbH",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 500,
+      "sources": [
+        "IXP:CIXP"
+      ]
+    },
+    {
+      "asn": 20940,
+      "name": "Akamai Technologies",
+      "info_traffic": "100+Tbps",
+      "policy_general": "Open",
+      "info_prefixes4": 12000,
+      "sources": [
+        "IXP:CIXP"
+      ]
+    }
+  ],
+  "Vienna": [
+    {
+      "asn": 6762,
+      "name": "Telecom Italia Sparkle",
+      "info_traffic": "10-20Tbps",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 350000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 13237,
+      "name": "euNetworks Group",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 5000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 1853,
+      "name": "ACOnet",
+      "info_traffic": "100-200Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 750,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 1299,
+      "name": "Arelion (Twelve99)",
+      "info_traffic": "100+Tbps",
+      "policy_general": "Restrictive",
+      "info_prefixes4": null,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 3257,
+      "name": "GTT Communications (AS3257)",
+      "info_traffic": "",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 500000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 20704,
+      "name": "www.funknetz.at LE GmbH",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 14,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 6830,
+      "name": "Liberty Global",
+      "info_traffic": "",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 40000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 174,
+      "name": "Cogent Communications, Inc.",
+      "info_traffic": "100+Tbps",
+      "policy_general": "No",
+      "info_prefixes4": 700000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 35492,
+      "name": "Verein FunkFeuer Wien",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 24953,
+      "name": "NETPLANET GmbH",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 300,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 12635,
+      "name": "ONE GmbH",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 3,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 3303,
+      "name": "Swisscom",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 10000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 3320,
+      "name": "Deutsche Telekom",
+      "info_traffic": "50-100Tbps",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 100000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 6461,
+      "name": "Zayo",
+      "info_traffic": "20-50Tbps",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 230000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 28889,
+      "name": "LinzNet ISP GmbH",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 45,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 33891,
+      "name": "Core-Backbone",
+      "info_traffic": "10-20Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 25000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 13030,
+      "name": "Init7",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 10000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 9002,
+      "name": "RETN",
+      "info_traffic": "20-50Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 100000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 1764,
+      "name": "next layer",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 3000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 21385,
+      "name": "Trusted Network GmbH",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 1500,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 39912,
+      "name": "oja.at",
+      "info_traffic": "100-200Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 500,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 8218,
+      "name": "Zayo Europe",
+      "info_traffic": "300-500Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 4000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 35369,
+      "name": "LINZ AG TELEKOM",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 16276,
+      "name": "OVHcloud",
+      "info_traffic": "10-20Tbps",
+      "policy_general": "Open",
+      "info_prefixes4": 5000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 12301,
+      "name": "One Hungary Ltd._12301",
+      "info_traffic": "100-200Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 400,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 21013,
+      "name": "eww ag / ITandTEL",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 400,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 44765,
+      "name": "MakeNewMedia Communications",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 8339,
+      "name": "Kabelplus GmbH",
+      "info_traffic": "200-300Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 44133,
+      "name": "IPAX Internet Services",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 0,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 21320,
+      "name": "GEANT IAS",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 40000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 22822,
+      "name": "Edgio - AS22822",
+      "info_traffic": "100+Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 5000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 9121,
+      "name": "Turk Telekom",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 45000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 48362,
+      "name": "Stadtwerke Feldkirch",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 250,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 8075,
+      "name": "Microsoft",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 2000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 6939,
+      "name": "Hurricane Electric",
+      "info_traffic": "100+Tbps",
+      "policy_general": "Open",
+      "info_prefixes4": 210000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 197999,
+      "name": "emit gmbh",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 1120,
+      "name": "Vienna Internet eXchange & ACOnet services",
+      "info_traffic": "20-100Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 32590,
+      "name": "Valve Corporation",
+      "info_traffic": "20-50Tbps",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 12605,
+      "name": "Liwest Kabelmedien",
+      "info_traffic": "200-300Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 49,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 42473,
+      "name": "Anexia",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 1000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 57169,
+      "name": "EDIS GmbH",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 150,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 8220,
+      "name": "Colt",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 25000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 30058,
+      "name": "FDCServers.Net",
+      "info_traffic": "5-10Tbps",
+      "policy_general": "Open",
+      "info_prefixes4": 30000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 47692,
+      "name": "Nessus GmbH",
+      "info_traffic": "500-1000Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 300,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 8447,
+      "name": "A1 Telekom Austria AG",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 3000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 6663,
+      "name": "Türk Telekom International",
+      "info_traffic": "10-20Tbps",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 40000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 32934,
+      "name": "Meta",
+      "info_traffic": "100+Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 8445,
+      "name": "Salzburg AG",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 110,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 56833,
+      "name": "mieX GmbH",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 20751,
+      "name": "AZISTA GmbH",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 35,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 5403,
+      "name": "APA-IT",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 26,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 49808,
+      "name": "Energie AG Oberösterreich Services und Digital Solutions GmbH",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 300,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 25447,
+      "name": "JM-DATA Telekom GmbH",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 0,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 1273,
+      "name": "Vodafone Global Network",
+      "info_traffic": "50-100Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 120000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 3212,
+      "name": "Telemach Slovenia",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Open",
+      "info_prefixes4": 250,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 8245,
+      "name": "Video-Broadcast GmbH",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "No",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 50047,
+      "name": "UCND United City Network Development GmbH",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 3,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 25255,
+      "name": "Drei Austria",
+      "info_traffic": "500-1000Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 500,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 48943,
+      "name": "kapper.net",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 80,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 203833,
+      "name": "firstcolo Austria",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 30,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 2914,
+      "name": "NTT Global IP Network",
+      "info_traffic": "",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 426000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 13004,
+      "name": "Serbian Open eXchange",
+      "info_traffic": "500-1000Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 420000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 20940,
+      "name": "Akamai Technologies",
+      "info_traffic": "100+Tbps",
+      "policy_general": "Open",
+      "info_prefixes4": 12000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 200851,
+      "name": "Bamboozle Web Services",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 43531,
+      "name": "IX Reach",
+      "info_traffic": "300-500Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 850,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 6507,
+      "name": "Riot Games",
+      "info_traffic": "500-1000Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 34779,
+      "name": "T-2 d.o.o.",
+      "info_traffic": "300-500Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 400,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 34347,
+      "name": "Citynet AT",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 75,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 29081,
+      "name": "WVNET Information & Kommunikation GmbH",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 31042,
+      "name": "Serbia BroadBand",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 5000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 34772,
+      "name": "Neotel",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 2000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 28725,
+      "name": "CETIN",
+      "info_traffic": "200-300Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 200,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 9009,
+      "name": "M247",
+      "info_traffic": "5-10Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 5000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 29287,
+      "name": "Wien Energie GmbH",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 51184,
+      "name": "fonira Telekom",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 150,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 6453,
+      "name": "TATA Communications Ltd",
+      "info_traffic": "20-50Tbps",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 500000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 15702,
+      "name": "euNetworks AT GmbH",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 0,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 2635,
+      "name": "Automattic",
+      "info_traffic": "300-500Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 150,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 24864,
+      "name": "Raiffeisen Informatik GmbH & Co KG",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 2906,
+      "name": "Netflix",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 250,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 16509,
+      "name": "Amazon.com",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 16000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 3223,
+      "name": "VOXILITY",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 8000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 39878,
+      "name": "Peter Rauter GmbH",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 29208,
+      "name": "Quantcom",
+      "info_traffic": "500-1000Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 1000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 57463,
+      "name": "NetIX Communications",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 500000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 8412,
+      "name": "Magenta Telekom",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 600,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 39560,
+      "name": "KT-NET Communications",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 250,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 51265,
+      "name": "Mass Response / spusu",
+      "info_traffic": "200-300Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 30,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 203329,
+      "name": "NTT Global Data Centers",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 500,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 50782,
+      "name": "COSYS DATA",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 25,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 20965,
+      "name": "GEANT R&E",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 40000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 8400,
+      "name": "TSSRB - Telekom Srbija",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 2000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 31510,
+      "name": "Innsbrucker Kommunalbetriebe",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 197540,
+      "name": "netcup GmbH",
+      "info_traffic": "",
+      "policy_general": "No",
+      "info_prefixes4": 250,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 47147,
+      "name": "ANX",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 15000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 42388,
+      "name": "Anexia CloudDNS",
+      "info_traffic": "",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 10,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 13046,
+      "name": "ISKON INTERNET",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 1000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 15498,
+      "name": "RTCnow Streaming Services",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 25,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 42,
+      "name": "PCH AS42",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 600,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 13335,
+      "name": "Cloudflare",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 80000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 12850,
+      "name": "Retelit S.p.A. (formerly Enter)",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 25101,
+      "name": "euinternet.net",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "No",
+      "info_prefixes4": 5,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 47592,
+      "name": "ACN Services",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 3,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 61098,
+      "name": "Akenes SA",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 9119,
+      "name": "Softnet Europe",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 600,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 44356,
+      "name": "Epsilon",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 250,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 35549,
+      "name": "Metronet telekomunikacije d.d.",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 120,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 44306,
+      "name": "Omonia",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 100000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 8793,
+      "name": "thinxx GmbH",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 10,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 207203,
+      "name": "TIMEWARP IT Consulting",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 43848,
+      "name": "Gamsjaeger",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 21,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 10310,
+      "name": "Yahoo!",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 1000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 59890,
+      "name": "Kabel-TV Lampert",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 200,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 201240,
+      "name": "Verein OpenIoT",
+      "info_traffic": "0-20Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 2,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 40980,
+      "name": "Telematica Internet Service Provider",
+      "info_traffic": "",
+      "policy_general": "No",
+      "info_prefixes4": 50,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 34224,
+      "name": "Neterra",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 2800,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 199236,
+      "name": "Emarsys eMarketing Systems AG",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 51577,
+      "name": "Styria IT Solutions d.o.o.",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 3,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 20546,
+      "name": "SOPRADO GmbH",
+      "info_traffic": "300-500Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 2000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 8540,
+      "name": "AMA netwoRX",
+      "info_traffic": "100-200Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 1000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 61423,
+      "name": "JMP Technology Services GmbH",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 51658,
+      "name": "Patrick Janesch trading as Lucesem",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 6798,
+      "name": "Net4You Internet",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 51776,
+      "name": "Sportradar AG",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 208323,
+      "name": "Foundation for Applied Privacy",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 1,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 55256,
+      "name": "Netskope",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 54113,
+      "name": "Fastly, Inc.",
+      "info_traffic": "100+Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 1000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 38955,
+      "name": "World4You Internet Services GmbH",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 0,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 31374,
+      "name": "EBE EDV",
+      "info_traffic": "20-100Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 1,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 49322,
+      "name": "ViM Internetdienstleistungen GmbH",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 199159,
+      "name": "DATASIX",
+      "info_traffic": "",
+      "policy_general": "No",
+      "info_prefixes4": 0,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 42354,
+      "name": "Anexia Customers",
+      "info_traffic": "",
+      "policy_general": "No",
+      "info_prefixes4": 0,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 40979,
+      "name": "Anexia AS40979",
+      "info_traffic": "",
+      "policy_general": "No",
+      "info_prefixes4": 0,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 34798,
+      "name": "willhaben",
+      "info_traffic": "",
+      "policy_general": "No",
+      "info_prefixes4": 10,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 203752,
+      "name": "E-CAPS.net",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 1,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 32261,
+      "name": "Subspace",
+      "info_traffic": "",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 40,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 60587,
+      "name": "XINON Carrier Network",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 300,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 212567,
+      "name": "Freie Netze Muenchen e.V.",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 15,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 198785,
+      "name": "Sedmi Odjel d.o.o.",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 64457,
+      "name": "Matteo Fruhwald trading as PipeHost e.U.",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 2,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 196922,
+      "name": "Hofmeir Media GmbH",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 128,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 5511,
+      "name": "Orange",
+      "info_traffic": "50-100Tbps",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 250000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 40994,
+      "name": "Alwyzon",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 31317,
+      "name": "AnschlussWerk",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 25,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 63473,
+      "name": "HostHatch",
+      "info_traffic": "300-500Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 1000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 3330,
+      "name": "eww ag / ITandTEL AS3330",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 200,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 59779,
+      "name": "IXOLIT",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 0,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 4455,
+      "name": "BSO",
+      "info_traffic": "300-500Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 1500,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 61211,
+      "name": "SETCOR",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 23,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 49544,
+      "name": "i3D.net",
+      "info_traffic": "5-10Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 5000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 49025,
+      "name": "Prozeta",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 4000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 207163,
+      "name": "Sky Group",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 30,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 200970,
+      "name": "Riepert Informationstechnologie GmbH",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 396986,
+      "name": "ByteDance",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 19551,
+      "name": "Thales/Imperva",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Open",
+      "info_prefixes4": 4000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 59456,
+      "name": "Cloud-Brokers",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 50,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 62167,
+      "name": "Tismi",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 20,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 47200,
+      "name": "NIX.CZ Route Servers",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 250000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 6881,
+      "name": "NIX.CZ, z.s.p.o.",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 201470,
+      "name": "Citynet AT - BACKUP Network",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 1,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 39409,
+      "name": "MyRootPW.com",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 4000,
+      "sources": [
+        "IXP:VOIXP",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 208689,
+      "name": "HELLOLY",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 3,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 209050,
+      "name": "Digimagical",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 1,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 5405,
+      "name": "Inter.link",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 20000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 44176,
+      "name": "VNext",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 50,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 25198,
+      "name": "ZetServers",
+      "info_traffic": "5-10Tbps",
+      "policy_general": "Open",
+      "info_prefixes4": 2500,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 5578,
+      "name": "SWAN / exBENESTRA",
+      "info_traffic": "100-200Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 500,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 212085,
+      "name": "Alexander Bruegmann",
+      "info_traffic": "20-100Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 2871,
+      "name": "Tobias Dostal",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 0,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 47559,
+      "name": "VOIXP Route Servers",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 0,
+      "sources": [
+        "IXP:VOIXP",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 204508,
+      "name": "MLGT",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:VOIXP",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 206322,
+      "name": "Österreichische Post AG",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 60274,
+      "name": "EDV Consulting Zoichter GmbH",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 6774,
+      "name": "BICS",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 10000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 6204,
+      "name": "ZET.NET",
+      "info_traffic": "10-20Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 8000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 198400,
+      "name": "IP Austria 198400",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 207929,
+      "name": "IP Austria 207929",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 215628,
+      "name": "Xenox IT & Kommunikations GmbH",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 7,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 137409,
+      "name": "Global Secure Layer",
+      "info_traffic": "20-50Tbps",
+      "policy_general": "Open",
+      "info_prefixes4": 25000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 6775,
+      "name": "Fink Telecom Services GmbH",
+      "info_traffic": "300-500Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 200,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 200273,
+      "name": "Lisa Kowalsky",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 216369,
+      "name": "jkdev",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 60733,
+      "name": "PERKE",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 600,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 24940,
+      "name": "Hetzner Online",
+      "info_traffic": "5-10Tbps",
+      "policy_general": "Open",
+      "info_prefixes4": 1000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 8560,
+      "name": "IONOS SE",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Open",
+      "info_prefixes4": 5000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 44908,
+      "name": "Manuel Gatterer",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 0,
+      "sources": [
+        "IXP:VOIXP",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 215120,
+      "name": "Evolus",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 12453,
+      "name": "Bernhard Kraft",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 200,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 203391,
+      "name": "ClouDNS",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 29278,
+      "name": "Rackhost",
+      "info_traffic": "500-1000Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 2000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 214017,
+      "name": "Generic ISP",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 214834,
+      "name": "Rekade Networks",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 3,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 50952,
+      "name": "GNM-IX Route Servers",
+      "info_traffic": "5-10Tbps",
+      "policy_general": "Open",
+      "info_prefixes4": 200000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 34927,
+      "name": "FogNet - iFog GmbH",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 2000,
+      "sources": [
+        "IXP:VOIXP",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 35952,
+      "name": "ParadoxNetworks, Inc (Europe)",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 58299,
+      "name": "Openfactory GmbH",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 6000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 199570,
+      "name": "fluctus GmbH",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 25761,
+      "name": "55 IT Services GmbH",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 51396,
+      "name": "Pfcloud UG",
+      "info_traffic": "100-200Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 500,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 6718,
+      "name": "NAV Communications",
+      "info_traffic": "100-200Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 2000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 198510,
+      "name": "XTDEF Limited  - AS198510",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 5,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 206804,
+      "name": "EstNOC",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 55,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 47927,
+      "name": "Wifiweb srl",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 25,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 20189,
+      "name": "Akamai Direct Connect",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 40,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 5400,
+      "name": "BT",
+      "info_traffic": "1-5Tbps",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 20000,
+      "sources": [
+        "IXP:VIX",
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 208024,
+      "name": "Alpenhost",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 3,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 214929,
+      "name": "LastResponse",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 10000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 31500,
+      "name": "GNM",
+      "info_traffic": "200-300Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 180000,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 212094,
+      "name": "AndreSchmidt",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": null,
+      "sources": [
+        "netfac:Vienna"
+      ]
+    },
+    {
+      "asn": 198524,
+      "name": "iLOL hostmaster",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 3856,
+      "name": "PCH AS3856",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 1,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 702,
+      "name": "Verizon - EMEA",
+      "info_traffic": "",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 15000,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 208414,
+      "name": "WEDOS Global",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 31529,
+      "name": "DENIC Anycast",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 40,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 60823,
+      "name": "iForce IT",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 12577,
+      "name": "mmc gmbh",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 8596,
+      "name": "hotze.com GmbH",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 20,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 30971,
+      "name": "nic.at",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 60,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 20804,
+      "name": "EXATEL SA",
+      "info_traffic": "500-1000Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 50000,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 8674,
+      "name": "Netnod",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 500,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 28760,
+      "name": "Infotech EDV-Systeme GmbH",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 15958,
+      "name": "CETIN Ltd. Belgrade",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 1500,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 199081,
+      "name": "Lancom",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 500,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 204457,
+      "name": "Atlantis Telekomünikasyon bil. hizm. san.tic.ltd.şti.",
+      "info_traffic": "300-500Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 10000,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 31543,
+      "name": "myNET",
+      "info_traffic": "100-200Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 90,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 215219,
+      "name": "Florian Berthold trading as Sub-Net e.U.",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 1,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 21360,
+      "name": "Empirion Telekommunikations Services GmbH",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": null,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 10282,
+      "name": "Orange Business Services Central Europe",
+      "info_traffic": "200-300Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 2000,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 3209,
+      "name": "Vodafone Germany",
+      "info_traffic": "",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 20000,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 34758,
+      "name": "Axera AS34758",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 300,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 12654,
+      "name": "RIPE NCC RIS Project",
+      "info_traffic": "0-20Mbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 21215,
+      "name": "UGNI",
+      "info_traffic": "100+Tbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 5000,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 31229,
+      "name": "Beyond.pl",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 0,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 2686,
+      "name": "AT&T EMEA",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 5000,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 43061,
+      "name": "Stelkom d.o.o.",
+      "info_traffic": "5-10Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 37,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 8387,
+      "name": "T-Systems Austria GesmbH",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 27,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 62373,
+      "name": "Christian Singerl",
+      "info_traffic": "1-5Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 10,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 50629,
+      "name": "LWLcom",
+      "info_traffic": "500-1000Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 2500,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 7713,
+      "name": "Telekomunikasi Indonesia Int (TELIN)",
+      "info_traffic": "10-20Tbps",
+      "policy_general": "Restrictive",
+      "info_prefixes4": 10000,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 44865,
+      "name": "derStandard.at",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 1,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 34288,
+      "name": "Kantonsschule Zug",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 25,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 60517,
+      "name": "CABLEVISION",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 32787,
+      "name": "Akamai Prolexic DDoS Mitigation",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 15000,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 5606,
+      "name": "GTS Telecom",
+      "info_traffic": "50-100Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 5000,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 29056,
+      "name": "Citycom Telekommunikation",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 70,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 200070,
+      "name": "CZ.NIC, z.s.p.o. (AS200070)",
+      "info_traffic": "100-1000Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 50,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 1121,
+      "name": "VIX Route Servers",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 90000,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 25467,
+      "name": "Akton",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 15576,
+      "name": "NTS Workspace AG",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 1000,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 26415,
+      "name": "VeriSign Global Registry Services",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 300,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 34183,
+      "name": "Bundesministerium f. Gesundheit",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 2,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 21283,
+      "name": "A1 Slovenija",
+      "info_traffic": "100-200Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 200,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 25152,
+      "name": "RIPE NCC K-Root Operations",
+      "info_traffic": "0-20Mbps",
+      "policy_general": "Open",
+      "info_prefixes4": 5,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 2614,
+      "name": "RoEduNet",
+      "info_traffic": "20-50Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 250,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 23764,
+      "name": "CTGNet",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 50000,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 9146,
+      "name": "BHTelecom",
+      "info_traffic": "300-500Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 400,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 54994,
+      "name": "meteversecloud",
+      "info_traffic": "20-50Tbps",
+      "policy_general": "Open",
+      "info_prefixes4": 2000,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 212828,
+      "name": "twopeaks digital e.U.",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:VOIXP"
+      ]
+    },
+    {
+      "asn": 50226,
+      "name": "NETcompany",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 209162,
+      "name": "INTERNET HELLAS",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 100,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 8302,
+      "name": "Zattoo",
+      "info_traffic": "",
+      "policy_general": "Selective",
+      "info_prefixes4": 20,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 112,
+      "name": "DNS-OARC-112",
+      "info_traffic": "",
+      "policy_general": "Open",
+      "info_prefixes4": 2,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 30081,
+      "name": "CacheFly",
+      "info_traffic": "20-50Tbps",
+      "policy_general": "Open",
+      "info_prefixes4": 500,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 5603,
+      "name": "Telekom Slovenije",
+      "info_traffic": "300-500Gbps",
+      "policy_general": "Selective",
+      "info_prefixes4": 800,
+      "sources": [
+        "IXP:VIX"
+      ]
+    },
+    {
+      "asn": 205275,
+      "name": "ROMARG",
+      "info_traffic": "10-20Gbps",
+      "policy_general": "Open",
+      "info_prefixes4": 0,
+      "sources": [
+        "IXP:VIX"
+      ]
+    }
+  ]
+}
